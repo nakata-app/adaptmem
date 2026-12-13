@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+**/checkpoints/
+benchmarks/data/*
+!benchmarks/data/split_ids_100_400.json
+benchmarks/bench-model*/
+benchmarks/*.log
+
+# OS metadata
+.DS_Store
